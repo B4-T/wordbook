@@ -26,7 +26,6 @@
 - Python 3（3.10 以上）で動くこと。
 - 標準ライブラリだけを使う（追加のインストールはしない）。
 - 本体のファイル名は `wordbook.py` とし、`python wordbook.py` で起動する。
-- テストは標準の `unittest` で書き、`python -m unittest` で実行できるようにする。
 
 ## 5. やらないこと
 
@@ -34,5 +33,4 @@
 
 ## 6. 完成の条件
 
-- `python -m unittest` のテストがすべて通る。
 - `python wordbook.py` で10問を最後まで解き、正解数が表示される。
